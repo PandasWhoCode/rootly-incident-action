@@ -50,7 +50,7 @@ jobs:
 
       - name: Setup Ruby
         id: setup-ruby
-        uses: step-security/setup-ruby@6055f5c78270e95fe65fa83ad61ab69596bf05df # v1.344.0
+        uses: step-security/setup-ruby@578579fd59fc09caf558e04b427976b43c084fae # v1.349.0
         with:
           ruby-version: ruby
 
